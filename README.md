@@ -1,4 +1,4 @@
-# Generative AI Homework 4
+# Generative AI
 
 ## Attention Mechanisms and Transformers
 
